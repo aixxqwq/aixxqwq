@@ -21,7 +21,7 @@
 
 <h2 align="center">🌸 About Me</h2>
 
-<img align="right" src="assets/moon.webp" alt="Pastel moon" width="36%"/>
+<img align="right" src="assets/moon-pastel.webp" alt="Pastel moon" width="36%"/>
 
 **Aisha** here, a **Data Science** student at AIU on a state grant.
 
