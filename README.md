@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/moon-banner.webp" alt="Moon rising" width="100%"/>
+  <img src="assets/moon-top.webp" alt="Moon rising" width="100%"/>
 </p>
 
 <h1 align="center">Hi 🪷, I'm Saribaeva Aisha</h1>
