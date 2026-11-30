@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="Pixel art: strawberry valley with the Astana skyline" width="100%"/>
+  <img src="assets/valley.png" alt="Pixel strawberry valley" width="100%"/>
 </p>
 
 <h1 align="center">Hi, I'm Saribaeva Aisha🪷</h1>
