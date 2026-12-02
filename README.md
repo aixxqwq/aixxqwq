@@ -58,8 +58,8 @@ More on my website: **[aixxqwq.github.io](https://aixxqwq.github.io)**
 </p>
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=aixxqwq&show_icons=true&hide_border=true&border_radius=10&bg_color=1F161D&title_color=FF8FB8&icon_color=FF6FA5&text_color=F3D3DF&ring_color=FF6FA5" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aixxqwq&layout=compact&hide_border=true&border_radius=10&bg_color=1F161D&title_color=FF8FB8&text_color=F3D3DF" alt="Most used languages"/>
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aixxqwq&theme=radical" alt="GitHub stats"/>
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aixxqwq&theme=radical" alt="Most used languages"/>
 </p>
 
 <h2 align="center">🌺 Activity Graph</h2>
