@@ -41,6 +41,10 @@ More on my website: **[aixxqwq.github.io](https://aixxqwq.github.io)**
   <b><a href="https://bilim-buddy.onrender.com/">Bilim Buddy</a></b> is a working MVP of a study app with a virtual pet: the more you study, the better your pet does. The idea is to make studying a habit you actually want to keep.
 </p>
 
+<p align="center">
+  🏆 <b>3rd place</b> at the student pitch competition at AIU (December 2026)
+</p>
+
 <h2 align="center">🎀 Tech Stack</h2>
 
 <p align="center">
