@@ -62,11 +62,6 @@ More on my website: **[aixxqwq.github.io](https://aixxqwq.github.io)**
   <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aixxqwq&theme=radical" alt="Most used languages"/>
 </p>
 
-<h2 align="center">🌺 Activity Graph</h2>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/ff8fb8/aixxqwq" alt="Contribution graph" width="100%"/>
-</p>
 
 <h2 align="center">💌 Contact</h2>
 
